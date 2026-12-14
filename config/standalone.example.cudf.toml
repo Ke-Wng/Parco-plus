@@ -1,0 +1,17 @@
+enable_telemetry = false
+
+[storage]
+data_home = "./greptimedb_data/cudf"
+
+[[region_engine]]
+[region_engine.mito.gpu_compactor]
+compactor = "gpu"
+merge_backend = "cudf"
+io_mode = "host_staged"
+
+[[region_engine]]
+[region_engine.file]
+
+[[region_engine]]
+[region_engine.metric]
+sparse_primary_key_encoding = false

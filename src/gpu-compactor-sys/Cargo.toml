@@ -1,0 +1,10 @@
+[package]
+name = "gpu-compactor-sys"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+links = "gpu_compactor"
+
+[build-dependencies]
+cmake = "0.1"

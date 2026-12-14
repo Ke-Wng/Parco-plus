@@ -1,0 +1,4 @@
+{
+  "logging": { "level": "ERROR" },
+  "properties": { "allow_compat_mode": false }
+}

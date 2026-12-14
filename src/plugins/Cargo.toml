@@ -1,0 +1,23 @@
+[package]
+name = "plugins"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+auth.workspace = true
+clap.workspace = true
+cli.workspace = true
+common-base.workspace = true
+common-error.workspace = true
+common-meta.workspace = true
+datanode.workspace = true
+flow.workspace = true
+frontend.workspace = true
+meta-srv.workspace = true
+serde.workspace = true
+snafu.workspace = true
+standalone.workspace = true
